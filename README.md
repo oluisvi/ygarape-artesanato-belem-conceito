@@ -11,3 +11,10 @@ Protótipo estático, mobile first, criado para organizar referências da curado
 - Fontes de imagem: `ASSET_CREDITS.md`
 
 O mix muda com frequência. Fotos, valores, autoria e disponibilidade precisam ser confirmados com a equipe antes de uso público.
+
+## Publicação
+
+- Vitrine: https://oluisvi.github.io/ygarape-artesanato-belem-conceito/
+- Prancha HTML: https://oluisvi.github.io/ygarape-artesanato-belem-conceito/arte/prancha.html
+- Prancha PNG: https://oluisvi.github.io/ygarape-artesanato-belem-conceito/arte/prancha.png
+
